@@ -128,5 +128,8 @@ Kérlek a hibabejelentésben add meg:
 
 ## Licenc
 
-MIT, lásd a [LICENSE](LICENSE) fájlt. Az XScreenSaver hackjei nincsenek a repóban,
-azok az `xscreensaver` csomag részei és a saját licencük vonatkozik rájuk.
+MIT, lásd a [LICENSE](LICENSE) fájlt.
+
+A képernyőkímélőket (hackeket) Jamie Zawinski és a hackek szerzői írták, az
+[XScreenSaver](https://www.jwz.org/xscreensaver/) részei. Ez a projekt nem tartalmaz belőlük semmit,
+csak a telepített `xscreensaver` csomagból futtatja őket, és rájuk a saját licencük vonatkozik.
